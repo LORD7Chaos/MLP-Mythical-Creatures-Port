@@ -1,0 +1,146 @@
+{
+  "aj_a": {
+    "sounds": [
+      "mythical_creatures_port:aj_a1",
+      "mythical_creatures_port:aj_a2",
+      "mythical_creatures_port:aj_a3",
+      "mythical_creatures_port:aj_a4"
+    ],
+    "replace": true
+  },
+  "dash_a": {
+    "sounds": [
+      "mythical_creatures_port:dash_a1",
+      "mythical_creatures_port:dash_a2",
+      "mythical_creatures_port:dash_a3",
+      "mythical_creatures_port:dash_a4"
+    ],
+    "replace": true
+  },
+  "rainboom": {
+    "sounds": [
+      "mythical_creatures_port:rainboom"
+    ],
+    "replace": true
+  },
+  "twi_a": {
+    "sounds": [
+      "mythical_creatures_port:twi_a1",
+      "mythical_creatures_port:twi_a2",
+      "mythical_creatures_port:twi_a3",
+      "mythical_creatures_port:twi_a4"
+    ],
+    "replace": true
+  },
+  "beastroar": {
+    "sounds": [
+      "mythical_creatures_port:beastroar"
+    ],
+    "replace": true
+  },
+  "bosshurt": {
+    "sounds": [
+      "mythical_creatures_port:bosshurt"
+    ],
+    "replace": true
+  },
+  "fanfare": {
+    "sounds": [
+      "mythical_creatures_port:fanfare"
+    ],
+    "replace": true
+  },
+  "explodemagic": {
+    "sounds": [
+      "mythical_creatures_port:explodemagic",
+      "mythical_creatures_port:explodemagic2"
+    ],
+    "replace": true
+  },
+  "flap_a": {
+    "sounds": [
+      "mythical_creatures_port:flap_a1",
+      "mythical_creatures_port:flap_a2"
+    ],
+    "replace": true
+  },
+  "trevor_a": {
+    "sounds": [
+      "mythical_creatures_port:trevor_a1",
+      "mythical_creatures_port:trevor_a2",
+      "mythical_creatures_port:trevor_a3"
+    ],
+    "replace": true
+  },
+  "howl_h": {
+    "sounds": [
+      "mythical_creatures_port:howl_h1",
+      "mythical_creatures_port:howl_h2"
+    ],
+    "replace": true
+  },
+  "pincer_a": {
+    "sounds": [
+      "mythical_creatures_port:pincer_a1",
+      "mythical_creatures_port:pincer_a2",
+      "mythical_creatures_port:pincer_a3",
+      "mythical_creatures_port:pincer_a4"
+    ],
+    "replace": true
+  },
+  "roar": {
+    "sounds": [
+      "mythical_creatures_port:roar"
+    ],
+    "replace": true
+  },
+  "twilighthurt": {
+    "sounds": [
+      "mythical_creatures_port:twilighthurt"
+    ],
+    "replace": true
+  },
+  "growl": {
+    "sounds": [
+      "mythical_creatures_port:growl"
+    ],
+    "replace": true
+  },
+  "toughpain": {
+    "sounds": [
+      "mythical_creatures_port:toughpain"
+    ],
+    "replace": true
+  },
+  "toughdeath": {
+    "sounds": [
+      "mythical_creatures_port:toughdeath"
+    ],
+    "replace": true
+  },
+  "ursaroar": {
+    "sounds": [
+      "mythical_creatures_port:ursaroar"
+    ],
+    "replace": true
+  },
+  "lightningdeath": {
+    "sounds": [
+      "mythical_creatures_port:lightningdeath"
+    ],
+    "replace": true
+  },
+  "windigo_a": {
+    "sounds": [
+      "mythical_creatures_port:windigo_a1",
+      "mythical_creatures_port:windigo_a2"
+    ],
+    "replace": true
+  },
+  "cragadile_a": {
+    "sounds": [
+      "mythical_creatures_port:cragadile_a1"
+    ],
+    "replace": true
+  }
+}

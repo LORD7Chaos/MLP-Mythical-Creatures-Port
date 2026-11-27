@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "T",
+    "D"
+  ],
+  "key": {
+    "D": {
+      "item": "mythical_creatures_port:bowser_bone"
+    },
+    "T": {
+      "item": "mythical_creatures_port:phoenix_block"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:bone_sword"
+  }
+}

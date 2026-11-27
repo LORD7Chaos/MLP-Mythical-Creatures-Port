@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "mythical_creatures_port:apples"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:hard_apple"
+  }
+}

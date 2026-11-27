@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "T T",
+    "T T"
+  ],
+  "key": {
+    "T": {
+      "item": "mythical_creatures_port:twilicorn_block"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:twilicorn_leggings"
+  }
+}

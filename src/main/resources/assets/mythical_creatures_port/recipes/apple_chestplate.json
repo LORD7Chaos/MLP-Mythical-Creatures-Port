@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    "TTT",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "mythical_creatures_port:apple_block"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:apple_chestplate"
+  }
+}

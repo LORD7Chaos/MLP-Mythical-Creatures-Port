@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mythical_creatures_port:reinforced_bone"
+    }
+  ],
+  "result": {
+    "item": "mythical_creatures_port:bowser_bone"
+  }
+}

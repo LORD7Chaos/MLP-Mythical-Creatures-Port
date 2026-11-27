@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "TDT",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "mythical_creatures_port:crag_scale"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:crag_hammer"
+  }
+}

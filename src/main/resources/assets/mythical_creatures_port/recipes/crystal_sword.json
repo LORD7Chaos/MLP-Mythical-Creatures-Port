@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "T",
+    "D"
+  ],
+  "key": {
+    "D": {
+      "item": "mythical_creatures_port:diamond_gems"
+    },
+    "T": {
+      "item": "mythical_creatures_port:aurora_gem"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:crystal_sword"
+  }
+}

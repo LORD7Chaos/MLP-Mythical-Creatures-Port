@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "ACA",
+    "CCC"
+  ],
+  "key": {
+    "A": {
+      "item": "mythical_creatures_port:bowser_eye"
+    },
+    "B": {
+      "item": "mythical_creatures_port:phoenix_block"
+    },
+    "C": {
+      "item": "mythical_creatures_port:bowser_bone"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:bone_helmet"
+  }
+}

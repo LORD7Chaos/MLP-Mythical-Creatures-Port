@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mythical_creatures_port:dark_crystal_block"
+    }
+  ],
+  "result": {
+    "item": "mythical_creatures_port:dark_crystal",
+    "count": 9
+  }
+}

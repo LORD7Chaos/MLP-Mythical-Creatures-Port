@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    "T T"
+  ],
+  "key": {
+    "T": {
+      "item": "mythical_creatures_port:dark_crystal"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:dark_boots"
+  }
+}

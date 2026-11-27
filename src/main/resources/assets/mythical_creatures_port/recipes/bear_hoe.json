@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TT",
+    " D",
+    " D"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "mythical_creatures_port:bear_tooth"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:bear_hoe"
+  }
+}

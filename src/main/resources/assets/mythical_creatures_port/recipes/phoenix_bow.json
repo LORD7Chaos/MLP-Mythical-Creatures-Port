@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " TD",
+    "T D",
+    " TD"
+  ],
+  "key": {
+    "T": {
+      "item": "mythical_creatures_port:phoenix_block"
+    },
+    "D": {
+      "item": "mythical_creatures_port:phoenix_feather"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:phoenix_bow"
+  }
+}

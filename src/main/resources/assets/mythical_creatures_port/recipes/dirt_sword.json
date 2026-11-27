@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "T",
+    "D"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "minecraft:dirt"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:dirt_sword"
+  }
+}

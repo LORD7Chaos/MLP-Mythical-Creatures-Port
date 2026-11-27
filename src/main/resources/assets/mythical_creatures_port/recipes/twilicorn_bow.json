@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " TD",
+    "T D",
+    " TD"
+  ],
+  "key": {
+    "T": {
+      "item": "mythical_creatures_port:twilicorn_block"
+    },
+    "D": {
+      "item": "mythical_creatures_port:twilight_star"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:twilicorn_bow"
+  }
+}

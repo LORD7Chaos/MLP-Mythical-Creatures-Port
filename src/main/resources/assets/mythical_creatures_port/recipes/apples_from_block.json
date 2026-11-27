@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mythical_creatures_port:apple_block"
+    }
+  ],
+  "result": {
+    "item": "mythical_creatures_port:apples",
+    "count": 9
+  }
+}

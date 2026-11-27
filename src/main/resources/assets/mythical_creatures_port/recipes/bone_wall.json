@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mythical_creatures_port:bone_brick"
+    }
+  ],
+  "result": {
+    "item": "mythical_creatures_port:bone_wall",
+    "count": 1
+  }
+}

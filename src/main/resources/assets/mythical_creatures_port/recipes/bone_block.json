@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "mythical_creatures_port:bowser_bone"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:bone_block"
+  }
+}

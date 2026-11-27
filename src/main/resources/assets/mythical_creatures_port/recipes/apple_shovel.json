@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "D",
+    "D"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "mythical_creatures_port:apple_block"
+    }
+  },
+  "result": {
+    "item": "mythical_creatures_port:apple_shovel"
+  }
+}
