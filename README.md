@@ -13,7 +13,7 @@ This project contains no original assets. Textures, sounds, models and animation
 
 ## Credits
 
-- [Original mod](https://www.curseforge.com/minecraft/mc-mods/mlp-mythical-creatures) by HurricaneSHL.
+- [Original mod](https://www.curseforge.com/minecraft/mc-mods/mlp-mythical-creatures-updated-to-1-7-10) by HurricaneSHL.
 - [ArchaicLib](https://www.curseforge.com/minecraft/mc-mods/archaiclib) by electrifiedded.
 
 All rights to the original content belong to their respective owners.
