@@ -17,3 +17,6 @@ jobs:
     uses: CleanroomMC/Conventions/.github/workflows/build.yml@1.4.0
     with:
       release-branch: main
+      java-version: |
+        8
+        25
